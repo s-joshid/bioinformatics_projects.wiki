@@ -13,7 +13,7 @@ To showcase how this database can be explored in detail, I choose to explore the
 ![](https://github.com/s-joshid/bioinformatics_projects/blob/main/ENCODE/avg_TP53_by_age.png)
 
 I then plotted TP53 expression across tissue types and subset by age groups to explore how this gene expresses throughout different tissue types. This plot is shown below. 
-
+![](https://github.com/s-joshid/bioinformatics_projects/blob/main/ENCODE/avg_TP53_tissue_source.png)
 
 
 
