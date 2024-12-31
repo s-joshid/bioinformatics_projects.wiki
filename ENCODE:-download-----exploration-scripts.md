@@ -10,6 +10,7 @@ My download script, [get_total_rna_seq.py](https://github.com/s-joshid/bioinform
 [data_analysis_RNA_seq.py](https://github.com/s-joshid/bioinformatics_projects/blob/main/ENCODE/get_total_rna_Seq.py) explores the resulting combined .tsv. In this script I explore the longest gene in the dataset, the most common genes among each of the life stages: adult, child, and embryonic, as well as which of these common genes are unique to each life stage. 
 
 To showcase how this database can be explored in detail, I choose to explore the expression of the TP53 gene across different tissues and over different ages. I was interested in this protein as it is an important regulatory protein that is often mutated in cancer patients. For this exploration I added an additional life stage by separating adults into under and over 50 as age can be a confounding factor for gene expression. Below I have the expression of TP53 across these 4 life stages 
+![](https://github.com/s-joshid/bioinformatics_projects/blob/main/ENCODE/avg_TP53_by_age.png)
 
 
 
