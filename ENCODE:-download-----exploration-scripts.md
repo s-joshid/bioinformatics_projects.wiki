@@ -7,5 +7,9 @@ For this project I have focused on total RNA sequencing data from human donors. 
 My download script, [get_total_rna_seq.py](https://github.com/s-joshid/bioinformatics_projects/blob/main/ENCODE/get_total_rna_Seq.py), filters to keep the files I want to download. In this case I keep total RNA seq files from Homo Sapiens tissue samples, containing no sequencing warnings or errors. Files have 3 attempts to download before being skipped. Once all files have been downloaded, they are combined into one big .tsv file containing all experimental data and source.
 
 ## Preliminary data exploration   
-[data_analysis_RNA_seq.py]() explores the resulting combined .tsv. In this script I explore the longest gene in the dataset, the most common genes among each of the life stages: adult, child, and embryonic, as well as which of these common genes are unique to each life stage. 
+[data_analysis_RNA_seq.py](https://github.com/s-joshid/bioinformatics_projects/blob/main/ENCODE/get_total_rna_Seq.py) explores the resulting combined .tsv. In this script I explore the longest gene in the dataset, the most common genes among each of the life stages: adult, child, and embryonic, as well as which of these common genes are unique to each life stage. 
+
+To showcase how this database can be explored in detail, I choose to explore the expression of the TP53 gene across different tissues and over different ages. I was interested in this protein as it is an important regulatory protein that is often mutated in cancer patients. For this exploration I added an additional life stage by separating adults into under and over 50 as age can be a confounding factor for gene expression. Below I have the expression of TP53 across these 4 life stages 
+
+
 
