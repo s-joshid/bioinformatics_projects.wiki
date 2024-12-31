@@ -4,7 +4,8 @@ is an international collaboration, funded by the National Human Genome Research 
 For this project I have focused on total RNA sequencing data from human donors. I have developed 2 scripts, one for downloading and formatting my data and another for preliminary data explorations. 
 
 ## Filtering and Formatting 
-My download script, [get_total_rna_seq.py]()
+My download script, [get_total_rna_seq.py](https://github.com/s-joshid/bioinformatics_projects/blob/main/ENCODE/get_total_rna_Seq.py), filters to keep the files I want to download. In this case I keep total RNA seq files from Homo Sapiens tissue samples, containing no sequencing warnings or errors. Files have 3 attempts to download before being skipped. Once all files have been downloaded, they are combined into one big .tsv file containing all experimental data and source.
 
-## Preliminary data exploration 
+## Preliminary data exploration   
+[data_analysis_RNA_seq.py]() explores the resulting combined .tsv. In this script I explore the longest gene in the dataset, the most common genes among each of the life stages: adult, child, and embryonic, as well as which of these common genes are unique to each life stage. 
 
