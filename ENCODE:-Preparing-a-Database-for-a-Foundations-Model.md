@@ -9,7 +9,9 @@ My download script, [get_total_rna_seq.py](https://github.com/s-joshid/bioinform
 ## Preliminary data exploration   
 [data_analysis_RNA_seq.py](https://github.com/s-joshid/bioinformatics_projects/blob/main/ENCODE/get_total_rna_Seq.py) explores the resulting combined .tsv. The total RNA seq results are given as transcripts per million (TPM) and therefore have already been normalized. In this script I explore the longest gene in the dataset, the most common genes among each of the life stages: adult, child, and embryonic, as well as which of these common genes are unique to each life stage. 
 
-The longest gene was a non-coding RNA, hellpar, associated with the HELLP syndrome, a rare and serious pregnancy complication. 
+The longest gene was a non-coding RNA, hellpar, associated with the HELLP syndrome, a rare and serious pregnancy complication.
+
+Exploring the most common genes in this data, I found there to be 15,671 transcripts expressed in all embryonic samples with 604 of these uniquely expressed in this particular life stage. There were 19,120 transcripts expressed in all of the children's samples, of these 3,935 were unique to this life stage. As for adults, there were 10,325 transcripts expressed in all samples from this life stage and none were uniquely expressed.
 
 To showcase how this database can be explored in detail, I choose to explore the expression of the TP53 gene across different tissues and over different ages. I was interested in this protein as it is an important regulatory protein that is often mutated in cancer patients. For this exploration I added an additional life stage by separating adults into under and over 50 as age can be a confounding factor for gene expression. Below I have the expression of TP53 across these 4 life stages. 
 ![](https://github.com/s-joshid/bioinformatics_projects/blob/main/ENCODE/avg_TP53_by_age.png)
