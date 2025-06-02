@@ -1,5 +1,7 @@
 # Background 
-I have chosen to analyze the data from [Transcriptional Reversion of Cardiac Myocyte Fate During Mammalian Cardiac Regeneration](https://doi.org/10.1161/CIRCRESAHA.116.304269) by O'Mera et al. This paper was interesting as they explore the gene expression of adult mice, neonatal mice, and mice cardiac cell lines to undercover the gene expression differences that may determine why mice loose the ability to regenerate their cardiac cells over time. The authors were also committed to open source science and had great data availability. 
+I had chosen to analyze the data from [Transcriptional Reversion of Cardiac Myocyte Fate During Mammalian Cardiac Regeneration](https://doi.org/10.1161/CIRCRESAHA.116.304269) by O'Mera et al. This paper was interesting as they explore the gene expression of adult mice, neonatal mice, and mice cardiac cell lines to undercover the gene expression differences that may determine why mice loose the ability to regenerate their cardiac cells over time. The authors were also committed to open source science and had great data availability. 
+
+This project was done individually part of the BF591 course at Boston University
 
 # Approach
 I utilized R shiny to create an approachable way to explore the data generated through the numerous experimental conditions explored in this paper. 
