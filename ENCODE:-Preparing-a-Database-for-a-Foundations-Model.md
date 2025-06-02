@@ -3,7 +3,7 @@
 ENCODE is an international collaboration, funded by the National Human Genome Research Institute (NHGRI), aiming to identify all functional elements in human and mice genomes. They have vast amounts of freely available data, all of which have adhere to their standardization guidelines. Key assay types include RNA-seq, ChIP-Seq, DNase-seq, ATAC-seq, WGBS, and RAMPAGE. 
 For this project I have focused on total RNA sequencing data from human donors. This assay method includes coding and non-coding RNA transcripts which can aid in discovering novel RNA types, and provides insight into the mechanism behind transcription and translation. I have developed 2 scripts, one for downloading and formatting my data and another for preliminary data explorations. 
 
-This project was done with me and a classmate for the BF550 course at Boston University, Dec 2024
+This project was done with a classmate for the BF550 course at Boston University, Dec 2024
 
 ## Filtering and Formatting 
 My download script, [get_total_rna_seq.py](https://github.com/s-joshid/bioinformatics_projects/blob/main/ENCODE/get_total_rna_Seq.py), filters to keep the files I want to download. In this case I keep total RNA seq files from Homo Sapiens tissue samples, containing no sequencing warnings or errors. Files have 3 attempts to download before being skipped. Once all files have been downloaded, they are combined into one big .tsv file containing all experimental data and source.
