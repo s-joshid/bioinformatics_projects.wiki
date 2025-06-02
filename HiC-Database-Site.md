@@ -11,5 +11,6 @@ We had collaborated with the Kohwi lab at Columbia to design the site to fit the
 * A particular location's interactions across two experiments 
 #
 As well as accompanying plots when appropriate. Only members of the lab can access the tab for lab notes and adding or deleting experimental data. 
-As it is no longer available to the public, please see the below demo of the website. 
+As it is no longer available to the public, please see the below link for a demo of the website. 
 
+https://drive.google.com/file/d/1DKp1AD3goDffBIloDLpOnwyTYixeOVYX/view
